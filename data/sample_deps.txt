@@ -1,0 +1,12 @@
+# Sample dependency file
+# Format:  target: dep1 dep2 ...
+# Edge means "target depends on dep"
+
+main.cpp:  app.h logger.h
+app.h:     config.h utils.h
+logger.h:  utils.h io.h
+config.h:  types.h
+utils.h:   types.h
+io.h:      platform.h
+types.h:
+platform.h:

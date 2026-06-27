@@ -1,0 +1,5 @@
+build/
+build_cache
+*.o
+*.dSYM
+.DS_Store
